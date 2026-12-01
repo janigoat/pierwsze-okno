@@ -5,6 +5,7 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="okno.MainWindow"
         Width="500" Height="300"
+        WindowStartupLocation="CenterScreen"
         Title="Moje pierwsze okno">
     Welcome to Avalonia!
 </Window>
